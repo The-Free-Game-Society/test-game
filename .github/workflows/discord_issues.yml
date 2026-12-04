@@ -1,0 +1,16 @@
+# This workflow sends a notification to a Discord channel when an issue is created.
+name: Discord issues
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  notify-created-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Discord notification
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_ISSUES_WEBHOOK }}
+        uses: Ilshidur/action-discord@master
+        with:
+          args: "Issue created for ${{ github.event.repository.name }}: ${{ github.event.issue.title }} - ${{ github.event.issue.html_url }}"
