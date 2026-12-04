@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cfyj6q0qbet2w"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_adsq3"]
+font_size = 100
+
+[node name="Game" type="Node2D" unique_id=959366151]
+
+[node name="Label" type="Label" parent="." unique_id=641497088]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 439.0
+offset_top = 260.0
+offset_right = 663.0
+offset_bottom = 397.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "TEST"
+label_settings = SubResource("LabelSettings_adsq3")
