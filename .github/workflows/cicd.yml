@@ -73,7 +73,7 @@ jobs:
 
       - name: Validate Git Diff
         run: |
-          ./scripts/validate_git_diff.sh
+          bash ./scripts/validate_git_diff.sh
 
       - name: Debug - Show build outputs
         run: |
