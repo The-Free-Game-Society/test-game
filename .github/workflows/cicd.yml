@@ -128,6 +128,7 @@ jobs:
         uses: ncipollo/release-action@v1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          allowUpdates: true
           generateReleaseNotes: true
           tag: ${{ github.ref_name }}
           artifacts: |
